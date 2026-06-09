@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atmakuru Bhavana Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#e0f2fe,#fce7f3,#dcfce7,#fef3c7);
+    color:#333;
+}
+
+/* Header */
+header{
+    background:linear-gradient(135deg,#2563eb,#ec4899);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.profile-pic{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    margin-bottom:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+header h1{
+    font-size:42px;
+}
+
+header p{
+    font-size:18px;
+    margin-top:10px;
+}
+
+/* Navigation */
+nav{
+    background:#1e293b;
+    text-align:center;
+    padding:15px;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#f9a8d4;
+}
+
+/* Container */
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:20px auto;
+}
+
+/* Cards */
+.card{
+    background:white;
+    margin-bottom:20px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+h2{
+    color:#2563eb;
+    border-bottom:3px solid #ec4899;
+    display:inline-block;
+    margin-bottom:15px;
+    padding-bottom:5px;
+}
+
+h3{
+    color:#ec4899;
+    margin-top:10px;
+    margin-bottom:10px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:8px 0;
+}
+
+.contact a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:bold;
+}
+
+/* Footer */
+footer{
+    background:#1e293b;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <!-- Replace bhavana.jpg with your photo name -->
+    <img src="bhavana.jpeg"alt="BhavanaPhoto" class="profile-pic">
+
+    <h1>ATMAKURU BHAVANA</h1>
+
+    <p>B.Tech Student | Computer Science Engineering</p>
+
+    <p>Email: bhavanaatmakuru1@gmail.com</p>
+    <p>Phone: 8886736224</p>
+
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <section id="about">
+        <div class="card">
+            <h2>About Me</h2>
+
+            <p>
+                Hello! I am <strong>Atmakuru Bhavana</strong>, a passionate
+                Computer Science Engineering student interested in Software
+                Development, Artificial Intelligence, Web Development and
+                Problem Solving. I enjoy learning new technologies and
+                building creative projects.
+            </p>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="card">
+            <h2>Education</h2>
+
+            <p><strong>B.Tech - Computer Science Engineering</strong></p>
+            <p>Currently Pursuing</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="card">
+            <h2>Skills</h2>
+
+            <ul>
+                <li>Python</li>
+                <li>Java</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>SQL</li>
+                <li>MS Excel</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="card">
+            <h2>Projects</h2>
+
+            <h3>Face Recognition System</h3>
+            <p>Developed using Python and OpenCV.</p>
+
+            <br>
+
+            <h3>Student Management System</h3>
+            <p>Web application for managing student records.</p>
+
+            <br>
+
+            <h3>Portfolio Website</h3>
+            <p>Responsive portfolio designed using HTML and CSS.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="card">
+            <h2>Strengths</h2>
+
+            <ul>
+                <li>Quick Learner</li>
+                <li>Team Player</li>
+                <li>Good Communication Skills</li>
+                <li>Problem Solving</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="card contact">
+            <h2>Contact</h2>
+
+            <p><strong>Name:</strong> Atmakuru Bhavana</p>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:bhavanaatmakuru1@gmail.com">
+                    bhavanaatmakuru1@gmail.com
+                </a>
+            </p>
+
+            <p><strong>Phone:</strong> 8886736224</p>
+
+            <p><strong>Location:</strong> Andhra Pradesh, India</p>
+
+            <p><strong>Languages:</strong> Telugu, English</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Atmakuru Bhavana | Student Portfolio | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
